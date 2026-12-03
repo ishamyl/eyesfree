@@ -22,7 +22,7 @@ from audio_feedback import AudioFeedback
 
 def pitch_to_paddle(pitch):
     minimum_pitch = 100
-    maximum_pitch = 1000
+    maximum_pitch = 300
 
     pitch = max(minimum_pitch, min(maximum_pitch, pitch))
 
